@@ -1,5 +1,17 @@
 # Änderungsprotokoll
 
+## 1.5 – 02.12.2026
+- Neuer Modus **Deathmatch**: jeder gegen jeden mit bis zu 5 Spielern (Blau, Rot, Grün, Gelb, Lila)
+  - Läuft immer auf der großen Karte (Industriegebiet)
+  - Respawn nach 1,5 Sekunden, jedes Mal an einem neuen Ort, möglichst weit weg von den Gegnern
+  - 1 Sekunde Spawnschutz
+  - Wer zuerst 10 Kills hat, gewinnt. Danach Rangliste und nach 8 Sekunden automatisch eine neue Runde.
+  - Killfeed oben rechts, Rangliste mit **Tab**, oben die eigenen Kills und wer führt
+  - Beitreten ist jederzeit möglich, auch mitten in der Runde. Die Spielliste zeigt z. B. „Deathmatch (3/5)“.
+  - Gleiche Namen bekommen automatisch eine Nummer („Max 2“)
+- Im Menü wählst du jetzt zwischen **Duell** und **Deathmatch**, bevor du hostest
+- **Nicht kompatibel mit 1.4:** Alle Spieler brauchen Version 1.5.
+
 ## 1.4 – 02.12.2026
 - Neue Optik für alle Karten:
   - **Hinterhof:** Sonnenuntergang mit Wolken, Ziegelmauern, Kopfsteinpflaster mit Pfützen, Holzkisten, Lichterketten, Häuser mit erleuchteten Fenstern

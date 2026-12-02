@@ -1,12 +1,12 @@
 # Duell-FPS
 
-Ein kleiner Ego-Shooter für Windows: **1 gegen 1 online**, gegen einen **Bot** (Leicht/Schwer) oder im **Aim-Trainer**.
+Ein kleiner Ego-Shooter für Windows: **1 gegen 1 online**, **Deathmatch mit bis zu 5 Spielern**, gegen einen **Bot** (Leicht/Schwer) oder im **Aim-Trainer**.
 
 ## ⬇️ Download (immer die neueste Version)
 
 **[DuellFPS.zip herunterladen](https://github.com/ebensbergerbsz-glitch/DuellFPS/raw/main/DuellFPS.zip)** (ca. 38 MB)
 
-**Aktuelle Version: 1.4** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
+**Aktuelle Version: 1.5** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
 
 ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.exe` starten.
 
@@ -22,10 +22,13 @@ ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.
 
 | Modus | So geht's |
 |---|---|
-| **Online (Host)** | „Spiel hosten“ klicken. Beim ersten Mal fragt Windows nach Administratorrechten: mit **„Ja“** bestätigen. Das Spiel richtet damit die Firewall selbst ein. |
+| **Online (Host)** | Oben **Duell** oder **Deathmatch** wählen, dann auf „Duell hosten“ bzw. „Deathmatch hosten“ klicken. Beim ersten Mal fragt Windows nach Administratorrechten: mit **„Ja“** bestätigen. Das Spiel richtet damit die Firewall selbst ein. |
 | **Online (Beitreten)** | Unter **„Spiele im Netzwerk“** erscheint das Spiel des Hosts automatisch, einfach draufklicken. Eine IP muss man nicht eintippen. |
+| **Deathmatch** | Jeder gegen jeden, 2 bis 5 Spieler, immer auf der großen Karte (Industriegebiet). Nach dem Ausscheiden spawnst du nach 1,5 Sekunden an einem neuen Ort. Wer zuerst **10 Kills** hat, gewinnt, danach startet automatisch eine neue Runde. Beitreten geht jederzeit, auch mitten im Spiel. **Tab** zeigt die Rangliste. |
 | **Bot – Leicht / Schwer** | Offline gegen den Computer |
 | **Aim-Trainer** | 60 Sekunden lang einen fliegenden Ball treffen. Jeder Treffer gibt 1 Punkt. |
+
+![Deathmatch](bilder/deathmatch.png)
 
 Die automatische Suche funktioniert im selben Netzwerk. Über das Internet braucht ihr **Tailscale** auf beiden PCs (dann die Tailscale-IP des Hosts unter „manuell mit IP“ eingeben) oder eine Portweiterleitung für **UDP 7777** beim Host.
 
@@ -74,4 +77,7 @@ Die Hauptwaffe wählst du vor dem Spiel im Menü. **Pistole und Messer hast du i
 
 ## Regeln
 
-Jeder hat **100 Leben** pro Runde. **Kopfschuss = sofort ausgeschaltet** (Shotgun nur aus der Nähe). Gegner ausgeschaltet = 1 Punkt. Wer zuerst **5 Punkte** hat, gewinnt.
+Jeder hat **100 Leben**. **Kopfschuss = sofort ausgeschaltet** (Shotgun nur aus der Nähe).
+
+- **Duell:** Gegner ausgeschaltet = 1 Punkt. Wer zuerst **5 Punkte** hat, gewinnt.
+- **Deathmatch:** Wer zuerst **10 Kills** hat, gewinnt. Nach jedem Respawn bist du 1 Sekunde lang geschützt.
