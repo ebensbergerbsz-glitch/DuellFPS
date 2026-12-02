@@ -1,5 +1,14 @@
 # Änderungsprotokoll
 
+## 1.4 – 02.12.2026
+- Neue Optik für alle Karten:
+  - **Hinterhof:** Sonnenuntergang mit Wolken, Ziegelmauern, Kopfsteinpflaster mit Pfützen, Holzkisten, Lichterketten, Häuser mit erleuchteten Fenstern
+  - **Neon-Arena:** Nacht mit Sternenhimmel, glänzender Boden mit Leuchtraster, Neonkanten, Flutlichter, Skyline
+  - **Industriegebiet:** Wolkenhimmel, Wellblech-Container mit Rost, Bodenmarkierungen, Maschendrahtzaun, Hafenkräne, Containerstapel, Schornsteine
+- Oberflächen mit Struktur (reagieren auf Licht), weiche Schatten unter Deckungen, Leucht-Effekte (Bloom)
+- Teamfarben der Spielfiguren leuchten leicht, damit man sie auch im Dunkeln gut erkennt
+- Kompatibel mit 1.3: Kollision und Regeln sind unverändert.
+
 ## 1.3.2 – 02.12.2026
 - Fehler behoben: Beim Sprung von einer niedrigen Box auf eine höhere blieb man in der Luft hängen. Der Schummelschutz des Hosts misst die Sprunghöhe jetzt von der Fläche, auf der man zuletzt stand.
 - Kompatibel mit 1.3 (die Korrektur wirkt beim Host).
