@@ -6,7 +6,7 @@ Ein kleiner Ego-Shooter für Windows: **1 gegen 1 online**, **Deathmatch mit bis
 
 **[DuellFPS.zip herunterladen](https://github.com/ebensbergerbsz-glitch/DuellFPS/raw/main/DuellFPS.zip)** (ca. 38 MB)
 
-**Aktuelle Version: 1.6** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
+**Aktuelle Version: 1.7** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
 
 ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.exe` starten.
 
@@ -32,6 +32,24 @@ ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.
 ![Deathmatch](bilder/deathmatch.png)
 
 Die automatische Suche funktioniert im selben Netzwerk. Über das Internet braucht ihr **Tailscale** auf beiden PCs (dann die Tailscale-IP des Hosts unter „manuell mit IP“ eingeben) oder eine Portweiterleitung für **UDP 7777** beim Host.
+
+## Skins & Kisten
+
+Im Hauptmenü unter **„Skins & Kisten“** gibt es für jede Waffe **5 Skins** (insgesamt 25) in vier Seltenheiten:
+
+| Seltenheit | Chance pro Kiste |
+|---|---|
+| Gewöhnlich | 55 % |
+| Selten | 28 % |
+| Episch | 13 % |
+| Legendär | 4 % |
+
+Eine Kiste kostet **100 Münzen**. Münzen gibt es fürs Spielen: **10 pro Kill** (gegen Bot Leicht 5), **50 pro Sieg**, im Aim-Trainer 1 Münze je 2 Treffer. Zum Start bekommst du 300 Münzen geschenkt. Ziehst du einen Skin doppelt, bekommst du Münzen zurück.
+
+Ausgerüstete Skins sehen auch deine Mitspieler.
+
+![Skins](bilder/skins.png)
+![Kiste](bilder/kiste.png)
 
 ## Karten
 

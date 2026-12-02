@@ -1,5 +1,14 @@
 # Änderungsprotokoll
 
+## 1.7 – 02.12.2026
+- **Waffen-Skins:** 5 Skins pro Waffe (25 insgesamt), z. B. Wüstentarn, Tigerbiss, Neon-Puls, Goldrausch, Galaxie, Drachenfeuer, Lava, Diamant, Regenbogen
+- Vier Seltenheiten: Gewöhnlich, Selten, Episch (mit Leuchtmuster), Legendär
+- **Kisten:** für 100 Münzen öffnen, mit Walzen-Animation. Doppelte Skins geben Münzen zurück.
+- **Münzen** fürs Spielen: 10 pro Kill (Bot Leicht 5), 50 pro Sieg, im Aim-Trainer 1 je 2 Treffer. 300 Münzen Startgeschenk.
+- Neues Menü „Skins & Kisten“ mit drehender 3D-Vorschau
+- Mitspieler sehen deine Skins, der Bot trägt zufällige Skins
+- **Nicht kompatibel mit 1.6:** Alle Spieler brauchen Version 1.7.
+
 ## 1.6 – 02.12.2026
 - Deathmatch mit **Lobby**: Der Host öffnet die Lobby, Mitspieler treten bei und sehen, wer schon da ist
 - Der Host startet das Spiel mit **Enter** (oder im Esc-Menü mit „Deathmatch jetzt starten“), sobald mindestens 2 Spieler da sind
