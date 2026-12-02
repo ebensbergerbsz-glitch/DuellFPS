@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 1.3 – 02.12.2026
+- Zwei neue Karten: **Klein – Hinterhof** (26 × 26 m) und **Groß – Industriegebiet** (70 × 70 m) mit farbigen Containern
+- Kartenwahl im Menü. Online bestimmt der Host die Karte, sie wird in der Spielliste angezeigt.
+- Der Bot findet sich auf allen Karten zurecht (feineres Wegenetz auf engen Karten).
+
 ## 1.2 – 02.12.2026
 - Spiele im Netzwerk werden automatisch gefunden. Der Mitspieler klickt einfach auf das Spiel, eine IP muss man nicht mehr eintippen.
 - Die Windows-Firewall wird beim ersten Hosten automatisch eingerichtet (einmal „Ja“ klicken). Alte Blockier-Regeln werden dabei entfernt.

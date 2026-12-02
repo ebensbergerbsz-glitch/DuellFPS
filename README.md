@@ -6,7 +6,7 @@ Ein kleiner Ego-Shooter für Windows: **1 gegen 1 online**, gegen einen **Bot** 
 
 **[DuellFPS.zip herunterladen](https://github.com/ebensbergerbsz-glitch/DuellFPS/raw/main/DuellFPS.zip)** (ca. 38 MB)
 
-**Aktuelle Version: 1.2** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
+**Aktuelle Version: 1.3** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
 
 ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.exe` starten.
 
@@ -28,6 +28,16 @@ ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.
 | **Aim-Trainer** | 60 Sekunden lang einen fliegenden Ball treffen. Jeder Treffer gibt 1 Punkt. |
 
 Die automatische Suche funktioniert im selben Netzwerk. Über das Internet braucht ihr **Tailscale** auf beiden PCs (dann die Tailscale-IP des Hosts unter „manuell mit IP“ eingeben) oder eine Portweiterleitung für **UDP 7777** beim Host.
+
+## Karten
+
+| Karte | Größe | Charakter |
+|---|---|---|
+| Klein – Hinterhof | 26 × 26 m | eng, schnelle Duelle |
+| Mittel – Arena | 40 × 40 m | ausgewogen |
+| Groß – Industriegebiet | 70 × 70 m | weite Wege, viel Deckung, gut für Sniper |
+
+Die Karte wählst du im Menü. Online gilt die Karte des Hosts, der Mitspieler sieht sie schon in der Spielliste.
 
 ## Waffen
 
