@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 1.3.1 – 02.12.2026
+- Fehler behoben: Mit der Sniper im Zielfernrohr konnte man sich nicht umsehen und nicht schießen.
+- Kompatibel mit 1.3: Ihr könnt zusammen spielen, auch wenn einer noch 1.3 hat.
+
 ## 1.3 – 02.12.2026
 - Zwei neue Karten: **Klein – Hinterhof** (26 × 26 m) und **Groß – Industriegebiet** (70 × 70 m) mit farbigen Containern
 - Kartenwahl im Menü. Online bestimmt der Host die Karte, sie wird in der Spielliste angezeigt.
