@@ -1,5 +1,13 @@
 # Änderungsprotokoll
 
+## 1.2 – 02.12.2026
+- Spiele im Netzwerk werden automatisch gefunden. Der Mitspieler klickt einfach auf das Spiel, eine IP muss man nicht mehr eintippen.
+- Die Windows-Firewall wird beim ersten Hosten automatisch eingerichtet (einmal „Ja“ klicken). Alte Blockier-Regeln werden dabei entfernt.
+- Versionsprüfung: Bei unterschiedlichen Versionen erscheint eine klare Meldung.
+- Kein endloses „Verbinde …“ mehr: Nach 8 Sekunden bricht das Spiel ab und erklärt mögliche Gründe.
+- IP-Anzeige mit Namen der Verbindung (z. B. „WLAN“), virtuelle Adapter (VirtualBox usw.) werden ausgeblendet.
+- Menü in zwei Spalten
+
 ## 1.1 – 02.12.2026
 - 100 Leben statt 3 Treffern, Waffen machen unterschiedlich viel Schaden
 - Kopfschuss = sofort ausgeschaltet (eigene, kleinere Kopf-Trefferzone)

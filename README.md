@@ -6,7 +6,7 @@ Ein kleiner Ego-Shooter für Windows: **1 gegen 1 online**, gegen einen **Bot** 
 
 **[DuellFPS.zip herunterladen](https://github.com/ebensbergerbsz-glitch/DuellFPS/raw/main/DuellFPS.zip)** (ca. 38 MB)
 
-**Aktuelle Version: 1.1** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
+**Aktuelle Version: 1.2** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
 
 ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.exe` starten.
 
@@ -22,10 +22,12 @@ ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.
 
 | Modus | So geht's |
 |---|---|
-| **Online (Host)** | „Spiel hosten“ klicken. Unten links steht deine IP-Adresse für den Mitspieler. |
-| **Online (Beitreten)** | IP-Adresse des Hosts eintragen und „Beitreten“ klicken. |
+| **Online (Host)** | „Spiel hosten“ klicken. Beim ersten Mal fragt Windows nach Administratorrechten: mit **„Ja“** bestätigen. Das Spiel richtet damit die Firewall selbst ein. |
+| **Online (Beitreten)** | Unter **„Spiele im Netzwerk“** erscheint das Spiel des Hosts automatisch, einfach draufklicken. Eine IP muss man nicht eintippen. |
 | **Bot – Leicht / Schwer** | Offline gegen den Computer |
 | **Aim-Trainer** | 60 Sekunden lang einen fliegenden Ball treffen. Jeder Treffer gibt 1 Punkt. |
+
+Die automatische Suche funktioniert im selben Netzwerk. Über das Internet braucht ihr **Tailscale** auf beiden PCs (dann die Tailscale-IP des Hosts unter „manuell mit IP“ eingeben) oder eine Portweiterleitung für **UDP 7777** beim Host.
 
 ## Waffen
 
