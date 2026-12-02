@@ -6,7 +6,7 @@ Ein kleiner Ego-Shooter für Windows: **1 gegen 1 online**, gegen einen **Bot** 
 
 **[DuellFPS.zip herunterladen](https://github.com/ebensbergerbsz-glitch/DuellFPS/raw/main/DuellFPS.zip)** (ca. 38 MB)
 
-**Aktuelle Version: 1.0** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
+**Aktuelle Version: 1.1** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
 
 ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.exe` starten.
 
@@ -27,6 +27,18 @@ ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.
 | **Bot – Leicht / Schwer** | Offline gegen den Computer |
 | **Aim-Trainer** | 60 Sekunden lang einen fliegenden Ball treffen. Jeder Treffer gibt 1 Punkt. |
 
+## Waffen
+
+Die Hauptwaffe wählst du vor dem Spiel im Menü. **Pistole und Messer hast du immer dabei.**
+
+| Waffe | Schaden | Magazin | Besonderheit |
+|---|---|---|---|
+| Sturmgewehr | 22 | 30 | Dauerfeuer |
+| Sniper | 90 | 5 | Zielfernrohr (rechte Maustaste) |
+| Shotgun | 9 × 13 | 6 | auf kurze Distanz tödlich |
+| Pistole | 30 | 12 | immer dabei |
+| Messer | 55 | – | immer dabei, nur aus der Nähe |
+
 Über das Internet (nicht im selben WLAN) braucht ihr zusätzlich **Tailscale** auf beiden PCs oder eine Portweiterleitung für **UDP 7777** beim Host.
 
 ## Steuerung
@@ -37,9 +49,13 @@ ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.
 | Leertaste | springen |
 | Maus | umsehen |
 | Linksklick | schießen |
+| Rechtsklick | zielen / Zielfernrohr |
+| 1 / 2 / 3 | Hauptwaffe / Pistole / Messer |
+| Mausrad, Q | Waffe wechseln |
+| R | nachladen |
 | Esc | Menü / Pause |
 | F11 | Vollbild |
 
 ## Regeln
 
-3 Treffer = Gegner ausgeschaltet = 1 Punkt. Wer zuerst **5 Punkte** hat, gewinnt.
+Jeder hat **100 Leben** pro Runde. **Kopfschuss = sofort ausgeschaltet** (Shotgun nur aus der Nähe). Gegner ausgeschaltet = 1 Punkt. Wer zuerst **5 Punkte** hat, gewinnt.
