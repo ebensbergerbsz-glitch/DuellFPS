@@ -1,5 +1,13 @@
 # Änderungsprotokoll
 
+## 1.6 – 02.12.2026
+- Deathmatch mit **Lobby**: Der Host öffnet die Lobby, Mitspieler treten bei und sehen, wer schon da ist
+- Der Host startet das Spiel mit **Enter** (oder im Esc-Menü mit „Deathmatch jetzt starten“), sobald mindestens 2 Spieler da sind
+- Danach spawnen alle gleichzeitig, ein großer Countdown **3 – 2 – 1 – LOS!** läuft, erst dann kann man laufen und schießen
+- Nach dem Sieg (10 Kills) geht es nach 8 Sekunden zurück in die Lobby, der Host startet die nächste Runde
+- Die Spielliste zeigt, ob die Lobby offen ist oder das Spiel schon läuft. Beitreten geht weiterhin jederzeit.
+- **Nicht kompatibel mit 1.5:** Alle Spieler brauchen Version 1.6.
+
 ## 1.5 – 02.12.2026
 - Neuer Modus **Deathmatch**: jeder gegen jeden mit bis zu 5 Spielern (Blau, Rot, Grün, Gelb, Lila)
   - Läuft immer auf der großen Karte (Industriegebiet)
