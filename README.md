@@ -4,15 +4,17 @@ Ein kleiner Ego-Shooter für Windows: **1 gegen 1 online**, gegen einen **Bot** 
 
 ## ⬇️ Download (immer die neueste Version)
 
-**[DuellFPS.exe herunterladen](https://github.com/ebensbergerbsz-glitch/DuellFPS/releases/latest/download/DuellFPS.exe)**
+**[DuellFPS.zip herunterladen](https://github.com/ebensbergerbsz-glitch/DuellFPS/raw/main/DuellFPS.zip)** (ca. 38 MB)
 
-Alle Versionen mit Änderungsliste findest du unter [Releases](https://github.com/ebensbergerbsz-glitch/DuellFPS/releases).
+**Aktuelle Version: 1.0** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
+
+ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.exe` starten.
 
 > Für ein Online-Spiel müssen **beide Spieler dieselbe Version** haben. Lade dir im Zweifel einfach nochmal die neueste herunter.
 
 ## Starten
 
-1. `DuellFPS.exe` herunterladen und per Doppelklick starten. Eine Installation ist nicht nötig.
+1. `DuellFPS.zip` herunterladen, entpacken und `DuellFPS.exe` per Doppelklick starten. Eine Installation ist nicht nötig.
 2. Beim ersten Start zeigt Windows eventuell **„Der Computer wurde durch Windows geschützt“**. Klicke dann auf **„Weitere Informationen“** und danach auf **„Trotzdem ausführen“**. Die Warnung kommt, weil das Spiel nicht signiert ist.
 3. Wenn die Firewall fragt, den Zugriff für **private Netzwerke** erlauben.
 
