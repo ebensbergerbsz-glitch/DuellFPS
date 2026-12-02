@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 1.3.2 – 02.12.2026
+- Fehler behoben: Beim Sprung von einer niedrigen Box auf eine höhere blieb man in der Luft hängen. Der Schummelschutz des Hosts misst die Sprunghöhe jetzt von der Fläche, auf der man zuletzt stand.
+- Kompatibel mit 1.3 (die Korrektur wirkt beim Host).
+
 ## 1.3.1 – 02.12.2026
 - Fehler behoben: Mit der Sniper im Zielfernrohr konnte man sich nicht umsehen und nicht schießen.
 - Kompatibel mit 1.3: Ihr könnt zusammen spielen, auch wenn einer noch 1.3 hat.

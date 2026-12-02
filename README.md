@@ -6,7 +6,7 @@ Ein kleiner Ego-Shooter für Windows: **1 gegen 1 online**, gegen einen **Bot** 
 
 **[DuellFPS.zip herunterladen](https://github.com/ebensbergerbsz-glitch/DuellFPS/raw/main/DuellFPS.zip)** (ca. 38 MB)
 
-**Aktuelle Version: 1.3.1** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
+**Aktuelle Version: 1.3.2** (02.12.2026). Was sich geändert hat, steht im [Änderungsprotokoll](CHANGELOG.md).
 
 ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“) und dann `DuellFPS.exe` starten.
 
